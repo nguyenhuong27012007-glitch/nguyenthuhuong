@@ -1,0 +1,2433 @@
+{
+  "Q7_spam": {
+    "total_clean_reviews": 77463,
+    "total_spam_suspected": 321,
+    "spam_rate_pct": 0.414,
+    "signal_counts": {
+      "flag_high_freq_hash": 320,
+      "flag_seeding_5star": 289,
+      "flag_attack_1star_short": 32,
+      "flag_daily_burst": 0,
+      "flag_off_topic_ad": 0,
+      "natural_short_false_positives": 0
+    },
+    "by_type": {
+      "Seeding 5★ (bơm điểm)": 289,
+      "Tấn công 1★ (dìm điểm)": 32
+    },
+    "by_source": [
+      {
+        "source": "App Highlands",
+        "total": 19243,
+        "spam": 0,
+        "spam_pct": 0.0
+      },
+      {
+        "source": "Google Maps",
+        "total": 42826,
+        "spam": 321,
+        "spam_pct": 0.75
+      },
+      {
+        "source": "GrabFood",
+        "total": 9181,
+        "spam": 0,
+        "spam_pct": 0.0
+      },
+      {
+        "source": "ShopeeFood",
+        "total": 6213,
+        "spam": 0,
+        "spam_pct": 0.0
+      }
+    ],
+    "targeted_stores": [
+      {
+        "store_id": "HL012",
+        "spam_type": "Seeding 5★ (bơm điểm)",
+        "spam_cnt": 53,
+        "distinct_hashes": 9,
+        "avg_stars": 5.0
+      },
+      {
+        "store_id": "HL032",
+        "spam_type": "Seeding 5★ (bơm điểm)",
+        "spam_cnt": 51,
+        "distinct_hashes": 9,
+        "avg_stars": 5.0
+      },
+      {
+        "store_id": "HL023",
+        "spam_type": "Seeding 5★ (bơm điểm)",
+        "spam_cnt": 49,
+        "distinct_hashes": 9,
+        "avg_stars": 5.0
+      },
+      {
+        "store_id": "HL027",
+        "spam_type": "Seeding 5★ (bơm điểm)",
+        "spam_cnt": 49,
+        "distinct_hashes": 9,
+        "avg_stars": 5.0
+      },
+      {
+        "store_id": "HL018",
+        "spam_type": "Seeding 5★ (bơm điểm)",
+        "spam_cnt": 47,
+        "distinct_hashes": 9,
+        "avg_stars": 5.0
+      },
+      {
+        "store_id": "HL031",
+        "spam_type": "Seeding 5★ (bơm điểm)",
+        "spam_cnt": 40,
+        "distinct_hashes": 9,
+        "avg_stars": 5.0
+      },
+      {
+        "store_id": "HL084",
+        "spam_type": "Tấn công 1★ (dìm điểm)",
+        "spam_cnt": 32,
+        "distinct_hashes": 6,
+        "avg_stars": 1.0
+      }
+    ],
+    "audit_sample_50_counts": {
+      "Seeding 5★ (bơm điểm)": 32,
+      "Tấn công 1★ (dìm điểm)": 18
+    }
+  },
+  "Q1_competitors": {
+    "with_spam": {
+      "label": "all_clean_reviews",
+      "n_reviews": 77463,
+      "global_weighted_stars": 4.0873,
+      "m_p25": 387.75,
+      "overall_bayes_p25": {
+        "n_stores": 152,
+        "hl_mean": 4.0891,
+        "comp_mean": 4.2562,
+        "gap_mean": -0.1671,
+        "gap_median": -0.168,
+        "ci95_low": -0.2032,
+        "ci95_high": -0.1324,
+        "pct_hl_below_comp": 77.63,
+        "t_stat": -9.2783,
+        "t_p": 1.7141695421690398e-16,
+        "wilcoxon_p": 2.3467689346782922e-14
+      },
+      "overall_raw": {
+        "n_stores": 152,
+        "hl_mean": 4.0872,
+        "comp_mean": 4.2562,
+        "gap_mean": -0.169,
+        "gap_median": -0.154,
+        "ci95_low": -0.2168,
+        "ci95_high": -0.1217,
+        "pct_hl_below_comp": 69.74,
+        "t_stat": -6.8883,
+        "t_p": 1.4261516413945887e-10,
+        "wilcoxon_p": 2.360098014592923e-09
+      },
+      "overall_bayes_m30": {
+        "n_stores": 152,
+        "hl_mean": 4.0878,
+        "comp_mean": 4.2562,
+        "gap_mean": -0.1684,
+        "gap_median": -0.1596,
+        "ci95_low": -0.2139,
+        "ci95_high": -0.1233,
+        "pct_hl_below_comp": 69.74,
+        "t_stat": -7.1897,
+        "t_p": 2.8003587815667053e-11,
+        "wilcoxon_p": 4.768449266310375e-10
+      },
+      "overall_bayes_m50": {
+        "n_stores": 152,
+        "hl_mean": 4.0882,
+        "comp_mean": 4.2562,
+        "gap_mean": -0.1681,
+        "gap_median": -0.1603,
+        "ci95_low": -0.2126,
+        "ci95_high": -0.1242,
+        "pct_hl_below_comp": 71.05,
+        "t_stat": -7.3628,
+        "t_p": 1.0833149297359989e-11,
+        "wilcoxon_p": 2.055417152852049e-10
+      },
+      "by_distance_band": {
+        "<=200m": {
+          "n_stores": 78,
+          "hl_mean": 4.0774,
+          "comp_mean": 4.2667,
+          "gap_mean": -0.1893,
+          "gap_median": -0.1758,
+          "ci95_low": -0.2385,
+          "ci95_high": -0.1402,
+          "pct_hl_below_comp": 83.33,
+          "t_stat": -7.5528,
+          "t_p": 7.353194817684702e-11,
+          "wilcoxon_p": 1.5977045178090306e-09
+        },
+        "201-500m": {
+          "n_stores": 120,
+          "hl_mean": 4.1035,
+          "comp_mean": 4.2654,
+          "gap_mean": -0.162,
+          "gap_median": -0.1631,
+          "ci95_low": -0.2069,
+          "ci95_high": -0.117,
+          "pct_hl_below_comp": 70.83,
+          "t_stat": -6.9972,
+          "t_p": 1.6513409191799242e-10,
+          "wilcoxon_p": 2.3577259882304138e-09
+        },
+        ">500m": {
+          "n_stores": 81,
+          "hl_mean": 4.0856,
+          "comp_mean": 4.2584,
+          "gap_mean": -0.1728,
+          "gap_median": -0.1629,
+          "ci95_low": -0.2372,
+          "ci95_high": -0.1083,
+          "pct_hl_below_comp": 75.31,
+          "t_stat": -5.2074,
+          "t_p": 1.45284441676642e-06,
+          "wilcoxon_p": 2.708090080022357e-06
+        }
+      },
+      "by_city": {
+        "Cần Thơ": {
+          "n_stores": 8,
+          "hl_mean": 4.1639,
+          "comp_mean": 4.3458,
+          "gap_mean": -0.1819,
+          "gap_median": -0.098,
+          "ci95_low": -0.4094,
+          "ci95_high": 0.0109,
+          "pct_hl_below_comp": 62.5,
+          "t_stat": -1.5444,
+          "t_p": 0.16639735891350999,
+          "wilcoxon_p": 0.1953125
+        },
+        "Hà Nội": {
+          "n_stores": 47,
+          "hl_mean": 4.1008,
+          "comp_mean": 4.2704,
+          "gap_mean": -0.1696,
+          "gap_median": -0.1968,
+          "ci95_low": -0.2291,
+          "ci95_high": -0.1111,
+          "pct_hl_below_comp": 80.85,
+          "t_stat": -5.6104,
+          "t_p": 1.1064661921990566e-06,
+          "wilcoxon_p": 8.567931502057036e-07
+        },
+        "Hải Phòng": {
+          "n_stores": 7,
+          "hl_mean": 4.0999,
+          "comp_mean": 4.3357,
+          "gap_mean": -0.2358,
+          "gap_median": -0.2692,
+          "ci95_low": -0.3413,
+          "ci95_high": -0.1202,
+          "pct_hl_below_comp": 85.71,
+          "t_stat": -3.8238,
+          "t_p": 0.008721778284312299,
+          "wilcoxon_p": 0.03125
+        },
+        "TP.HCM": {
+          "n_stores": 76,
+          "hl_mean": 4.0657,
+          "comp_mean": 4.2393,
+          "gap_mean": -0.1737,
+          "gap_median": -0.1754,
+          "ci95_low": -0.2219,
+          "ci95_high": -0.1256,
+          "pct_hl_below_comp": 76.32,
+          "t_stat": -6.9325,
+          "t_p": 1.2421394123212645e-09,
+          "wilcoxon_p": 3.614867783061107e-08
+        },
+        "Đà Nẵng": {
+          "n_stores": 14,
+          "hl_mean": 4.1291,
+          "comp_mean": 4.2095,
+          "gap_mean": -0.0804,
+          "gap_median": -0.1075,
+          "ci95_low": -0.2002,
+          "ci95_high": 0.049,
+          "pct_hl_below_comp": 78.57,
+          "t_stat": -1.2033,
+          "t_p": 0.25031940050717105,
+          "wilcoxon_p": 0.2412109375
+        }
+      },
+      "by_brand": {
+        "Circle K (cà phê)": {
+          "n_stores": 57,
+          "hl_mean": 4.0865,
+          "comp_mean": 4.2632,
+          "gap_mean": -0.1767,
+          "gap_median": -0.1397,
+          "ci95_low": -0.2422,
+          "ci95_high": -0.1127,
+          "pct_hl_below_comp": 73.68,
+          "t_stat": -5.3286,
+          "t_p": 1.8251712940497312e-06,
+          "wilcoxon_p": 9.447217507332859e-06
+        },
+        "Cộng Cà Phê": {
+          "n_stores": 58,
+          "hl_mean": 4.0984,
+          "comp_mean": 4.281,
+          "gap_mean": -0.1826,
+          "gap_median": -0.1575,
+          "ci95_low": -0.2555,
+          "ci95_high": -0.1091,
+          "pct_hl_below_comp": 77.59,
+          "t_stat": -4.868,
+          "t_p": 9.307778750120054e-06,
+          "wilcoxon_p": 1.3780581173273562e-05
+        },
+        "KATINAT": {
+          "n_stores": 52,
+          "hl_mean": 4.0773,
+          "comp_mean": 4.2288,
+          "gap_mean": -0.1515,
+          "gap_median": -0.1405,
+          "ci95_low": -0.2257,
+          "ci95_high": -0.077,
+          "pct_hl_below_comp": 69.23,
+          "t_stat": -3.9989,
+          "t_p": 0.00020585297795096312,
+          "wilcoxon_p": 0.00033306437309692466
+        },
+        "Milano Coffee": {
+          "n_stores": 57,
+          "hl_mean": 4.1276,
+          "comp_mean": 4.2351,
+          "gap_mean": -0.1075,
+          "gap_median": -0.1006,
+          "ci95_low": -0.1803,
+          "ci95_high": -0.0386,
+          "pct_hl_below_comp": 63.16,
+          "t_stat": -2.9405,
+          "t_p": 0.004756448256058597,
+          "wilcoxon_p": 0.009931074081177063
+        },
+        "Phê La": {
+          "n_stores": 50,
+          "hl_mean": 4.0818,
+          "comp_mean": 4.232,
+          "gap_mean": -0.1502,
+          "gap_median": -0.1514,
+          "ci95_low": -0.2385,
+          "ci95_high": -0.0599,
+          "pct_hl_below_comp": 70.0,
+          "t_stat": -3.3027,
+          "t_p": 0.0017933265595840317,
+          "wilcoxon_p": 0.002525686043762576
+        },
+        "Phúc Long": {
+          "n_stores": 41,
+          "hl_mean": 4.1043,
+          "comp_mean": 4.222,
+          "gap_mean": -0.1177,
+          "gap_median": -0.1028,
+          "ci95_low": -0.2077,
+          "ci95_high": -0.0254,
+          "pct_hl_below_comp": 65.85,
+          "t_stat": -2.5148,
+          "t_p": 0.01603308722145755,
+          "wilcoxon_p": 0.017863041406599223
+        },
+        "Starbucks": {
+          "n_stores": 50,
+          "hl_mean": 4.1257,
+          "comp_mean": 4.228,
+          "gap_mean": -0.1023,
+          "gap_median": -0.0846,
+          "ci95_low": -0.1765,
+          "ci95_high": -0.0299,
+          "pct_hl_below_comp": 70.0,
+          "t_stat": -2.7245,
+          "t_p": 0.008902029002327769,
+          "wilcoxon_p": 0.01574343835962111
+        },
+        "The Coffee House": {
+          "n_stores": 60,
+          "hl_mean": 4.1042,
+          "comp_mean": 4.2667,
+          "gap_mean": -0.1625,
+          "gap_median": -0.1555,
+          "ci95_low": -0.2277,
+          "ci95_high": -0.0964,
+          "pct_hl_below_comp": 70.0,
+          "t_stat": -4.7277,
+          "t_p": 1.4537602841412365e-05,
+          "wilcoxon_p": 5.310583992387359e-05
+        },
+        "Trung Nguyên E-Coffee": {
+          "n_stores": 64,
+          "hl_mean": 4.1154,
+          "comp_mean": 4.2891,
+          "gap_mean": -0.1737,
+          "gap_median": -0.158,
+          "ci95_low": -0.2459,
+          "ci95_high": -0.1007,
+          "pct_hl_below_comp": 79.69,
+          "t_stat": -4.7214,
+          "t_p": 1.3502306123212354e-05,
+          "wilcoxon_p": 9.25798111450148e-06
+        }
+      },
+      "small_sample_examples": [
+        {
+          "store_id": "HL074",
+          "store_name": "Highlands Coffee Crescent Mall Quận 3",
+          "city": "TP.HCM",
+          "open_date": "2025-10-08",
+          "review_count": 39,
+          "raw_avg_stars": 4.435897435897436,
+          "bayes_p25": 4.11912820468492,
+          "raw_rank": 9.0,
+          "bayes_rank": 72.0
+        },
+        {
+          "store_id": "HL071",
+          "store_name": "Highlands Coffee Center Cách Mạng Tháng 8",
+          "city": "TP.HCM",
+          "open_date": "2025-08-27",
+          "review_count": 60,
+          "raw_avg_stars": 3.933333333333333,
+          "bayes_p25": 4.0666397796745715,
+          "raw_rank": 119.0,
+          "bayes_rank": 95.0
+        },
+        {
+          "store_id": "HL029",
+          "store_name": "Highlands Coffee Plaza Tôn Đức Thắng",
+          "city": "TP.HCM",
+          "open_date": "2025-09-09",
+          "review_count": 94,
+          "raw_avg_stars": 3.776595744680851,
+          "bayes_p25": 4.026648596469723,
+          "raw_rank": 144.0,
+          "bayes_rank": 116.0
+        },
+        {
+          "store_id": "HL120",
+          "store_name": "Highlands Coffee Trần Duy Hưng Đống Đa",
+          "city": "Hà Nội",
+          "open_date": "2025-09-19",
+          "review_count": 108,
+          "raw_avg_stars": 3.9444444444444446,
+          "bayes_p25": 4.056153225112031,
+          "raw_rank": 116.0,
+          "bayes_rank": 100.0
+        },
+        {
+          "store_id": "HL045",
+          "store_name": "Highlands Coffee Building Thái Hà",
+          "city": "TP.HCM",
+          "open_date": "2025-06-29",
+          "review_count": 113,
+          "raw_avg_stars": 3.6283185840707963,
+          "bayes_p25": 3.983700372140368,
+          "raw_rank": 153.0,
+          "bayes_rank": 128.0
+        }
+      ]
+    },
+    "without_spam_sensitivity": {
+      "label": "no_spam_reviews",
+      "n_reviews": 77142,
+      "global_weighted_stars": 4.0851,
+      "m_p25": 387.75,
+      "overall_bayes_p25": {
+        "n_stores": 152,
+        "hl_mean": 4.0869,
+        "comp_mean": 4.2562,
+        "gap_mean": -0.1694,
+        "gap_median": -0.1689,
+        "ci95_low": -0.2053,
+        "ci95_high": -0.1346,
+        "pct_hl_below_comp": 77.63,
+        "t_stat": -9.4208,
+        "t_p": 7.30568899613583e-17,
+        "wilcoxon_p": 1.0807796081946995e-14
+      },
+      "overall_raw": {
+        "n_stores": 152,
+        "hl_mean": 4.0848,
+        "comp_mean": 4.2562,
+        "gap_mean": -0.1714,
+        "gap_median": -0.1545,
+        "ci95_low": -0.2194,
+        "ci95_high": -0.1242,
+        "pct_hl_below_comp": 69.74,
+        "t_stat": -6.9917,
+        "t_p": 8.188332944012318e-11,
+        "wilcoxon_p": 1.4161522114449692e-09
+      },
+      "overall_bayes_m30": {
+        "n_stores": 152,
+        "hl_mean": 4.0854,
+        "comp_mean": 4.2562,
+        "gap_mean": -0.1708,
+        "gap_median": -0.1597,
+        "ci95_low": -0.2167,
+        "ci95_high": -0.1258,
+        "pct_hl_below_comp": 69.74,
+        "t_stat": -7.2987,
+        "t_p": 1.5414802195698578e-11,
+        "wilcoxon_p": 2.802704990004262e-10
+      },
+      "overall_bayes_m50": {
+        "n_stores": 152,
+        "hl_mean": 4.0858,
+        "comp_mean": 4.2562,
+        "gap_mean": -0.1704,
+        "gap_median": -0.1605,
+        "ci95_low": -0.2152,
+        "ci95_high": -0.1264,
+        "pct_hl_below_comp": 71.05,
+        "t_stat": -7.475,
+        "t_p": 5.825215598847706e-12,
+        "wilcoxon_p": 1.2099579700524496e-10
+      },
+      "by_distance_band": {
+        "<=200m": {
+          "n_stores": 78,
+          "hl_mean": 4.0762,
+          "comp_mean": 4.2667,
+          "gap_mean": -0.1905,
+          "gap_median": -0.1766,
+          "ci95_low": -0.2402,
+          "ci95_high": -0.1413,
+          "pct_hl_below_comp": 83.33,
+          "t_stat": -7.592,
+          "t_p": 6.183522851930244e-11,
+          "wilcoxon_p": 1.5020627944801373e-09
+        },
+        "201-500m": {
+          "n_stores": 120,
+          "hl_mean": 4.1005,
+          "comp_mean": 4.2654,
+          "gap_mean": -0.1649,
+          "gap_median": -0.1639,
+          "ci95_low": -0.2099,
+          "ci95_high": -0.1199,
+          "pct_hl_below_comp": 70.83,
+          "t_stat": -7.1073,
+          "t_p": 9.451453018753956e-11,
+          "wilcoxon_p": 1.4521706790092788e-09
+        },
+        ">500m": {
+          "n_stores": 81,
+          "hl_mean": 4.0829,
+          "comp_mean": 4.2584,
+          "gap_mean": -0.1755,
+          "gap_median": -0.1829,
+          "ci95_low": -0.2396,
+          "ci95_high": -0.111,
+          "pct_hl_below_comp": 75.31,
+          "t_stat": -5.2894,
+          "t_p": 1.0435211880238758e-06,
+          "wilcoxon_p": 1.9127904258332683e-06
+        }
+      },
+      "by_city": {
+        "Cần Thơ": {
+          "n_stores": 8,
+          "hl_mean": 4.163,
+          "comp_mean": 4.3458,
+          "gap_mean": -0.1829,
+          "gap_median": -0.099,
+          "ci95_low": -0.4103,
+          "ci95_high": 0.01,
+          "pct_hl_below_comp": 62.5,
+          "t_stat": -1.5525,
+          "t_p": 0.1644772086430112,
+          "wilcoxon_p": 0.1953125
+        },
+        "Hà Nội": {
+          "n_stores": 47,
+          "hl_mean": 4.1019,
+          "comp_mean": 4.2704,
+          "gap_mean": -0.1685,
+          "gap_median": -0.1979,
+          "ci95_low": -0.2281,
+          "ci95_high": -0.1104,
+          "pct_hl_below_comp": 80.85,
+          "t_stat": -5.6145,
+          "t_p": 1.0909397189654415e-06,
+          "wilcoxon_p": 7.414828502305681e-07
+        },
+        "Hải Phòng": {
+          "n_stores": 7,
+          "hl_mean": 4.099,
+          "comp_mean": 4.3357,
+          "gap_mean": -0.2367,
+          "gap_median": -0.2704,
+          "ci95_low": -0.3421,
+          "ci95_high": -0.1211,
+          "pct_hl_below_comp": 85.71,
+          "t_stat": -3.8391,
+          "t_p": 0.008567673524445636,
+          "wilcoxon_p": 0.03125
+        },
+        "TP.HCM": {
+          "n_stores": 76,
+          "hl_mean": 4.0608,
+          "comp_mean": 4.2393,
+          "gap_mean": -0.1785,
+          "gap_median": -0.1763,
+          "ci95_low": -0.2273,
+          "ci95_high": -0.1305,
+          "pct_hl_below_comp": 76.32,
+          "t_stat": -7.1284,
+          "t_p": 5.330700925256057e-10,
+          "wilcoxon_p": 2.0577699181228483e-08
+        },
+        "Đà Nẵng": {
+          "n_stores": 14,
+          "hl_mean": 4.1282,
+          "comp_mean": 4.2095,
+          "gap_mean": -0.0814,
+          "gap_median": -0.1083,
+          "ci95_low": -0.2011,
+          "ci95_high": 0.0481,
+          "pct_hl_below_comp": 78.57,
+          "t_stat": -1.2174,
+          "t_p": 0.2450867889184142,
+          "wilcoxon_p": 0.2412109375
+        }
+      },
+      "by_brand": {
+        "Circle K (cà phê)": {
+          "n_stores": 57,
+          "hl_mean": 4.081,
+          "comp_mean": 4.2632,
+          "gap_mean": -0.1821,
+          "gap_median": -0.1601,
+          "ci95_low": -0.2472,
+          "ci95_high": -0.1189,
+          "pct_hl_below_comp": 73.68,
+          "t_stat": -5.541,
+          "t_p": 8.373648125303998e-07,
+          "wilcoxon_p": 4.820145694079189e-06
+        },
+        "Cộng Cà Phê": {
+          "n_stores": 58,
+          "hl_mean": 4.0948,
+          "comp_mean": 4.281,
+          "gap_mean": -0.1862,
+          "gap_median": -0.1584,
+          "ci95_low": -0.2591,
+          "ci95_high": -0.1129,
+          "pct_hl_below_comp": 77.59,
+          "t_stat": -4.9827,
+          "t_p": 6.172278717970975e-06,
+          "wilcoxon_p": 1.0007582022887851e-05
+        },
+        "KATINAT": {
+          "n_stores": 52,
+          "hl_mean": 4.077,
+          "comp_mean": 4.2288,
+          "gap_mean": -0.1518,
+          "gap_median": -0.1415,
+          "ci95_low": -0.226,
+          "ci95_high": -0.0778,
+          "pct_hl_below_comp": 69.23,
+          "t_stat": -4.009,
+          "t_p": 0.00019930512582666472,
+          "wilcoxon_p": 0.0002998310481724163
+        },
+        "Milano Coffee": {
+          "n_stores": 57,
+          "hl_mean": 4.1263,
+          "comp_mean": 4.2351,
+          "gap_mean": -0.1088,
+          "gap_median": -0.1015,
+          "ci95_low": -0.1813,
+          "ci95_high": -0.0401,
+          "pct_hl_below_comp": 64.91,
+          "t_stat": -2.9866,
+          "t_p": 0.0041797009923517925,
+          "wilcoxon_p": 0.008642241794871278
+        },
+        "Phê La": {
+          "n_stores": 50,
+          "hl_mean": 4.0782,
+          "comp_mean": 4.232,
+          "gap_mean": -0.1538,
+          "gap_median": -0.1524,
+          "ci95_low": -0.2419,
+          "ci95_high": -0.0632,
+          "pct_hl_below_comp": 70.0,
+          "t_stat": -3.3839,
+          "t_p": 0.0014135248629380695,
+          "wilcoxon_p": 0.00197803909377825
+        },
+        "Phúc Long": {
+          "n_stores": 41,
+          "hl_mean": 4.1033,
+          "comp_mean": 4.222,
+          "gap_mean": -0.1186,
+          "gap_median": -0.1037,
+          "ci95_low": -0.2087,
+          "ci95_high": -0.0264,
+          "pct_hl_below_comp": 65.85,
+          "t_stat": -2.5353,
+          "t_p": 0.015248283703885635,
+          "wilcoxon_p": 0.017863041406599223
+        },
+        "Starbucks": {
+          "n_stores": 50,
+          "hl_mean": 4.1241,
+          "comp_mean": 4.228,
+          "gap_mean": -0.1039,
+          "gap_median": -0.0855,
+          "ci95_low": -0.1784,
+          "ci95_high": -0.0315,
+          "pct_hl_below_comp": 70.0,
+          "t_stat": -2.7669,
+          "t_p": 0.007961898357822787,
+          "wilcoxon_p": 0.014479791748943427
+        },
+        "The Coffee House": {
+          "n_stores": 60,
+          "hl_mean": 4.0992,
+          "comp_mean": 4.2667,
+          "gap_mean": -0.1674,
+          "gap_median": -0.1562,
+          "ci95_low": -0.2327,
+          "ci95_high": -0.1014,
+          "pct_hl_below_comp": 70.0,
+          "t_stat": -4.8503,
+          "t_p": 9.367160641096583e-06,
+          "wilcoxon_p": 3.629853357340287e-05
+        },
+        "Trung Nguyên E-Coffee": {
+          "n_stores": 64,
+          "hl_mean": 4.1121,
+          "comp_mean": 4.2891,
+          "gap_mean": -0.177,
+          "gap_median": -0.1591,
+          "ci95_low": -0.2501,
+          "ci95_high": -0.1035,
+          "pct_hl_below_comp": 81.25,
+          "t_stat": -4.7711,
+          "t_p": 1.1271050826332347e-05,
+          "wilcoxon_p": 8.700062707727967e-06
+        }
+      },
+      "small_sample_examples": [
+        {
+          "store_id": "HL074",
+          "store_name": "Highlands Coffee Crescent Mall Quận 3",
+          "city": "TP.HCM",
+          "open_date": "2025-10-08",
+          "review_count": 39,
+          "raw_avg_stars": 4.435897435897436,
+          "bayes_p25": 4.1171849152811975,
+          "raw_rank": 9.0,
+          "bayes_rank": 71.0
+        },
+        {
+          "store_id": "HL071",
+          "store_name": "Highlands Coffee Center Cách Mạng Tháng 8",
+          "city": "TP.HCM",
+          "open_date": "2025-08-27",
+          "review_count": 60,
+          "raw_avg_stars": 3.933333333333333,
+          "bayes_p25": 4.064787632822448,
+          "raw_rank": 119.0,
+          "bayes_rank": 94.0
+        },
+        {
+          "store_id": "HL029",
+          "store_name": "Highlands Coffee Plaza Tôn Đức Thắng",
+          "city": "TP.HCM",
+          "open_date": "2025-09-09",
+          "review_count": 94,
+          "raw_avg_stars": 3.776595744680851,
+          "bayes_p25": 4.024927166779971,
+          "raw_rank": 144.0,
+          "bayes_rank": 116.0
+        },
+        {
+          "store_id": "HL120",
+          "store_name": "Highlands Coffee Trần Duy Hưng Đống Đa",
+          "city": "Hà Nội",
+          "open_date": "2025-09-19",
+          "review_count": 108,
+          "raw_avg_stars": 3.9444444444444446,
+          "bayes_p25": 4.054480408666165,
+          "raw_rank": 116.0,
+          "bayes_rank": 99.0
+        },
+        {
+          "store_id": "HL045",
+          "store_name": "Highlands Coffee Building Thái Hà",
+          "city": "TP.HCM",
+          "open_date": "2025-06-29",
+          "review_count": 113,
+          "raw_avg_stars": 3.6283185840707963,
+          "bayes_p25": 3.9820442588042955,
+          "raw_rank": 153.0,
+          "bayes_rank": 128.0
+        }
+      ]
+    },
+    "sensitivity_spearman_rho": 0.992488,
+    "sensitivity_spearman_p": 4.386978593487106e-146,
+    "targeted_stores_shift": [
+      {
+        "store_id": "HL032",
+        "store_name": "Highlands Coffee Tower Phạm Ngọc Thạch",
+        "review_count_all": 563,
+        "review_count_nospam": 512,
+        "bayes_p25_all": 3.9693273324736147,
+        "bayes_p25_nospam": 3.9099846208349556,
+        "bayes_delta": -0.05934271163865912,
+        "bayes_rank_all": 131.0,
+        "bayes_rank_nospam": 144.0
+      },
+      {
+        "store_id": "HL018",
+        "store_name": "Highlands Coffee Co.opmart Quận 10",
+        "review_count_all": 375,
+        "review_count_nospam": 328,
+        "bayes_p25_all": 4.12564793359461,
+        "bayes_p25_nospam": 4.067074624654211,
+        "bayes_delta": -0.05857330894039947,
+        "bayes_rank_all": 65.0,
+        "bayes_rank_nospam": 92.0
+      },
+      {
+        "store_id": "HL012",
+        "store_name": "Highlands Coffee Phạm Ngọc Thạch Bình Tân",
+        "review_count_all": 529,
+        "review_count_nospam": 476,
+        "bayes_p25_all": 4.16780797529238,
+        "bayes_p25_nospam": 4.115784269286543,
+        "bayes_delta": -0.052023706005837056,
+        "bayes_rank_all": 42.0,
+        "bayes_rank_nospam": 72.0
+      },
+      {
+        "store_id": "HL027",
+        "store_name": "Highlands Coffee Láng Hạ Quận 5",
+        "review_count_all": 476,
+        "review_count_nospam": 427,
+        "bayes_p25_all": 4.201259578986153,
+        "bayes_p25_nospam": 4.152204556730593,
+        "bayes_delta": -0.049055022255559244,
+        "bayes_rank_all": 29.0,
+        "bayes_rank_nospam": 48.0
+      },
+      {
+        "store_id": "HL023",
+        "store_name": "Highlands Coffee Bà Triệu Bình Thạnh",
+        "review_count_all": 605,
+        "review_count_nospam": 556,
+        "bayes_p25_all": 4.1831659142274376,
+        "bayes_p25_nospam": 4.139876728578809,
+        "bayes_delta": -0.0432891856486286,
+        "bayes_rank_all": 38.0,
+        "bayes_rank_nospam": 57.0
+      },
+      {
+        "store_id": "HL031",
+        "store_name": "Highlands Coffee Cách Mạng Tháng 8 Tân Phú",
+        "review_count_all": 753,
+        "review_count_nospam": 713,
+        "bayes_p25_all": 4.0866429641457716,
+        "bayes_p25_nospam": 4.052699216530776,
+        "bayes_delta": -0.03394374761499552,
+        "bayes_rank_all": 86.0,
+        "bayes_rank_nospam": 100.0
+      },
+      {
+        "store_id": "HL084",
+        "store_name": "Highlands Coffee Tôn Đức Thắng Cầu Giấy",
+        "review_count_all": 685,
+        "review_count_nospam": 653,
+        "bayes_p25_all": 4.085609845117025,
+        "bayes_p25_nospam": 4.179686440159742,
+        "bayes_delta": 0.0940765950427167,
+        "bayes_rank_all": 87.0,
+        "bayes_rank_nospam": 39.0
+      }
+    ]
+  },
+  "Q3_H2_wait_time": {
+    "city_peak_summary": [
+      {
+        "city": "Cần Thơ",
+        "is_morning_peak": false,
+        "n": 42395,
+        "mean_w": 4.025,
+        "med_w": 3.5,
+        "p90_w": 7.5
+      },
+      {
+        "city": "Cần Thơ",
+        "is_morning_peak": true,
+        "n": 5055,
+        "mean_w": 4.398,
+        "med_w": 3.9,
+        "p90_w": 8.1
+      },
+      {
+        "city": "Hà Nội",
+        "is_morning_peak": false,
+        "n": 225068,
+        "mean_w": 4.297,
+        "med_w": 3.8,
+        "p90_w": 7.8
+      },
+      {
+        "city": "Hà Nội",
+        "is_morning_peak": true,
+        "n": 56038,
+        "mean_w": 6.494,
+        "med_w": 4.9,
+        "p90_w": 14.1
+      },
+      {
+        "city": "Hải Phòng",
+        "is_morning_peak": false,
+        "n": 42804,
+        "mean_w": 4.431,
+        "med_w": 3.9,
+        "p90_w": 7.9
+      },
+      {
+        "city": "Hải Phòng",
+        "is_morning_peak": true,
+        "n": 10984,
+        "mean_w": 4.508,
+        "med_w": 4.0,
+        "p90_w": 8.0
+      },
+      {
+        "city": "TP.HCM",
+        "is_morning_peak": false,
+        "n": 340143,
+        "mean_w": 4.531,
+        "med_w": 4.0,
+        "p90_w": 8.2
+      },
+      {
+        "city": "TP.HCM",
+        "is_morning_peak": true,
+        "n": 92377,
+        "mean_w": 6.575,
+        "med_w": 5.0,
+        "p90_w": 14.0
+      },
+      {
+        "city": "Đà Nẵng",
+        "is_morning_peak": false,
+        "n": 71589,
+        "mean_w": 4.221,
+        "med_w": 3.7,
+        "p90_w": 7.7
+      },
+      {
+        "city": "Đà Nẵng",
+        "is_morning_peak": true,
+        "n": 11513,
+        "mean_w": 4.518,
+        "med_w": 4.0,
+        "p90_w": 8.0
+      }
+    ],
+    "hanoi_store_type_peak": [
+      {
+        "store_type": "Văn phòng",
+        "is_morning_peak": true,
+        "n": 18061,
+        "mean_w": 10.713,
+        "med_w": 11.6,
+        "p90_w": 17.2
+      },
+      {
+        "store_type": "Siêu thị",
+        "is_morning_peak": true,
+        "n": 431,
+        "mean_w": 4.863,
+        "med_w": 4.4,
+        "p90_w": 8.5
+      },
+      {
+        "store_type": "Mặt phố",
+        "is_morning_peak": true,
+        "n": 32830,
+        "mean_w": 4.528,
+        "med_w": 4.0,
+        "p90_w": 8.0
+      },
+      {
+        "store_type": "Sân bay/Bến xe",
+        "is_morning_peak": true,
+        "n": 2396,
+        "mean_w": 4.509,
+        "med_w": 4.0,
+        "p90_w": 8.0
+      },
+      {
+        "store_type": "TTTM",
+        "is_morning_peak": true,
+        "n": 2320,
+        "mean_w": 3.83,
+        "med_w": 3.3,
+        "p90_w": 7.31
+      },
+      {
+        "store_type": "Siêu thị",
+        "is_morning_peak": false,
+        "n": 4004,
+        "mean_w": 4.868,
+        "med_w": 4.3,
+        "p90_w": 8.6
+      },
+      {
+        "store_type": "Mặt phố",
+        "is_morning_peak": false,
+        "n": 113066,
+        "mean_w": 4.533,
+        "med_w": 4.0,
+        "p90_w": 8.0
+      },
+      {
+        "store_type": "Văn phòng",
+        "is_morning_peak": false,
+        "n": 22813,
+        "mean_w": 4.522,
+        "med_w": 4.0,
+        "p90_w": 8.0
+      },
+      {
+        "store_type": "Sân bay/Bến xe",
+        "is_morning_peak": false,
+        "n": 9353,
+        "mean_w": 4.481,
+        "med_w": 4.0,
+        "p90_w": 8.0
+      },
+      {
+        "store_type": "TTTM",
+        "is_morning_peak": false,
+        "n": 75832,
+        "mean_w": 3.823,
+        "med_w": 3.3,
+        "p90_w": 7.3
+      }
+    ],
+    "nationwide_store_type_peak": [
+      {
+        "store_type": "Văn phòng",
+        "is_morning_peak": true,
+        "n": 46667,
+        "mean_w": 10.727,
+        "med_w": 11.5,
+        "p90_w": 17.3
+      },
+      {
+        "store_type": "Mặt phố",
+        "is_morning_peak": true,
+        "n": 113638,
+        "mean_w": 4.643,
+        "med_w": 4.1,
+        "p90_w": 8.3
+      },
+      {
+        "store_type": "Siêu thị",
+        "is_morning_peak": true,
+        "n": 3910,
+        "mean_w": 4.608,
+        "med_w": 4.1,
+        "p90_w": 8.2
+      },
+      {
+        "store_type": "Sân bay/Bến xe",
+        "is_morning_peak": true,
+        "n": 5296,
+        "mean_w": 4.555,
+        "med_w": 4.0,
+        "p90_w": 8.1
+      },
+      {
+        "store_type": "TTTM",
+        "is_morning_peak": true,
+        "n": 6456,
+        "mean_w": 3.828,
+        "med_w": 3.3,
+        "p90_w": 7.3
+      },
+      {
+        "store_type": "Siêu thị",
+        "is_morning_peak": false,
+        "n": 36699,
+        "mean_w": 4.663,
+        "med_w": 4.1,
+        "p90_w": 8.3
+      },
+      {
+        "store_type": "Mặt phố",
+        "is_morning_peak": false,
+        "n": 392860,
+        "mean_w": 4.641,
+        "med_w": 4.1,
+        "p90_w": 8.3
+      },
+      {
+        "store_type": "Sân bay/Bến xe",
+        "is_morning_peak": false,
+        "n": 20719,
+        "mean_w": 4.603,
+        "med_w": 4.1,
+        "p90_w": 8.2
+      },
+      {
+        "store_type": "Văn phòng",
+        "is_morning_peak": false,
+        "n": 59295,
+        "mean_w": 4.546,
+        "med_w": 4.0,
+        "p90_w": 8.1
+      },
+      {
+        "store_type": "TTTM",
+        "is_morning_peak": false,
+        "n": 212426,
+        "mean_w": 3.82,
+        "med_w": 3.3,
+        "p90_w": 7.3
+      }
+    ],
+    "tests": {
+      "hn_peak_vs_offpeak_mean_diff_min": 2.198,
+      "hn_peak_vs_offpeak_mwu_p": 0.0,
+      "hn_peak_office_mean": 10.713,
+      "hn_peak_office_median": 11.6,
+      "hn_peak_office_p90": 17.2,
+      "hn_peak_non_office_mean": 4.488,
+      "hn_peak_non_office_median": 4.0,
+      "hn_peak_office_vs_other_diff": 6.225,
+      "hn_peak_office_vs_other_mwu_p": 0.0,
+      "hn_peak_kruskal_stat": 15209.068,
+      "hn_peak_kruskal_p": 0.0,
+      "hn_vs_hcm_peak_diff": -0.081,
+      "hn_vs_hcm_peak_mwu_p": 3.3968017949317053e-07
+    },
+    "app_reviews_wait_link": {
+      "n_app_reviews": 19243,
+      "pearson_r": -0.0875,
+      "pearson_p": 5.37681746601151e-34,
+      "spearman_rho": -0.063,
+      "spearman_p": 2.0775769373978518e-18,
+      "ols_beta_wait_per_min": -0.01071,
+      "ols_se_cluster": 0.00369,
+      "ols_p_cluster": 0.003724251408495206,
+      "ols_r2": 0.0346,
+      "by_wait_bucket": [
+        {
+          "wait_bucket": "<=3p",
+          "n": 6732,
+          "avg_stars": 4.14,
+          "neg_1_2_pct": 3.298
+        },
+        {
+          "wait_bucket": "3-5p",
+          "n": 5630,
+          "avg_stars": 4.119,
+          "neg_1_2_pct": 2.984
+        },
+        {
+          "wait_bucket": "5-8p",
+          "n": 4460,
+          "avg_stars": 4.062,
+          "neg_1_2_pct": 4.664
+        },
+        {
+          "wait_bucket": "8-12p",
+          "n": 1772,
+          "avg_stars": 3.961,
+          "neg_1_2_pct": 6.885
+        },
+        {
+          "wait_bucket": ">12p",
+          "n": 649,
+          "avg_stars": 3.8,
+          "neg_1_2_pct": 11.864
+        }
+      ]
+    }
+  },
+  "Q3_H3_turnover": {
+    "fe_lags_with_spam_min5rev": [
+      {
+        "lag_months": 0,
+        "n_store_months": 3419,
+        "bivariate_r_turnover": -0.0835,
+        "bivariate_p_turnover": 9.995737658073354e-07,
+        "fe_beta_turnover": 0.2634,
+        "fe_p_turnover": 0.006524109134051745,
+        "fe_beta_tenure": 0.0132,
+        "fe_p_tenure": 2.1593706034271124e-07,
+        "fe_beta_training_per_staff": -0.0039,
+        "fe_p_training_per_staff": 0.7396547704540026,
+        "fe_beta_wait_mean": -0.1363,
+        "fe_p_wait_mean": 1.9244065838788005e-15,
+        "r2": 0.4969
+      },
+      {
+        "lag_months": 1,
+        "n_store_months": 3284,
+        "bivariate_r_turnover": -0.1791,
+        "bivariate_p_turnover": 4.394688849261787e-25,
+        "fe_beta_turnover": -0.4169,
+        "fe_p_turnover": 0.00013076527940269713,
+        "fe_beta_tenure": 0.0126,
+        "fe_p_tenure": 1.2448411155353923e-06,
+        "fe_beta_training_per_staff": -0.0021,
+        "fe_p_training_per_staff": 0.8650487805433972,
+        "fe_beta_wait_mean": -0.1137,
+        "fe_p_wait_mean": 5.032503870459435e-10,
+        "r2": 0.5111
+      },
+      {
+        "lag_months": 2,
+        "n_store_months": 3150,
+        "bivariate_r_turnover": -0.1318,
+        "bivariate_p_turnover": 1.1216443487816397e-13,
+        "fe_beta_turnover": -0.3541,
+        "fe_p_turnover": 0.0002200872805555728,
+        "fe_beta_tenure": 0.0066,
+        "fe_p_tenure": 0.01372953084355955,
+        "fe_beta_training_per_staff": -0.0058,
+        "fe_p_training_per_staff": 0.6424704746318596,
+        "fe_beta_wait_mean": -0.134,
+        "fe_p_wait_mean": 3.3644041371662385e-15,
+        "r2": 0.5095
+      },
+      {
+        "lag_months": 3,
+        "n_store_months": 3008,
+        "bivariate_r_turnover": -0.0699,
+        "bivariate_p_turnover": 0.00012423142129534254,
+        "fe_beta_turnover": -0.2026,
+        "fe_p_turnover": 0.03277897973504109,
+        "fe_beta_tenure": 0.0021,
+        "fe_p_tenure": 0.4730096425822701,
+        "fe_beta_training_per_staff": 0.0064,
+        "fe_p_training_per_staff": 0.6363366045757707,
+        "fe_beta_wait_mean": -0.1381,
+        "fe_p_wait_mean": 1.3459372595075732e-12,
+        "r2": 0.5066
+      }
+    ],
+    "fe_lags_no_spam_min5rev": [
+      {
+        "lag_months": 0,
+        "n_store_months": 3419,
+        "bivariate_r_turnover": -0.0826,
+        "bivariate_p_turnover": 1.328865521161467e-06,
+        "fe_beta_turnover": 0.2729,
+        "fe_p_turnover": 0.004273499239791698,
+        "fe_beta_tenure": 0.0131,
+        "fe_p_tenure": 1.9840940343713578e-07,
+        "fe_beta_training_per_staff": -0.0043,
+        "fe_p_training_per_staff": 0.7119251602466283,
+        "fe_beta_wait_mean": -0.137,
+        "fe_p_wait_mean": 4.655768462457125e-16,
+        "r2": 0.503
+      },
+      {
+        "lag_months": 1,
+        "n_store_months": 3284,
+        "bivariate_r_turnover": -0.1797,
+        "bivariate_p_turnover": 3.117842212373482e-25,
+        "fe_beta_turnover": -0.4277,
+        "fe_p_turnover": 7.66639941796023e-05,
+        "fe_beta_tenure": 0.0127,
+        "fe_p_tenure": 9.796629937883175e-07,
+        "fe_beta_training_per_staff": 0.0009,
+        "fe_p_training_per_staff": 0.9400722920401138,
+        "fe_beta_wait_mean": -0.114,
+        "fe_p_wait_mean": 3.155844739515564e-10,
+        "r2": 0.5175
+      },
+      {
+        "lag_months": 2,
+        "n_store_months": 3150,
+        "bivariate_r_turnover": -0.132,
+        "bivariate_p_turnover": 1.0112314484345165e-13,
+        "fe_beta_turnover": -0.3391,
+        "fe_p_turnover": 0.00040622620257680666,
+        "fe_beta_tenure": 0.0066,
+        "fe_p_tenure": 0.012183108442691928,
+        "fe_beta_training_per_staff": -0.0079,
+        "fe_p_training_per_staff": 0.5244589340874473,
+        "fe_beta_wait_mean": -0.1342,
+        "fe_p_wait_mean": 1.6704881861278553e-15,
+        "r2": 0.5162
+      },
+      {
+        "lag_months": 3,
+        "n_store_months": 3008,
+        "bivariate_r_turnover": -0.0691,
+        "bivariate_p_turnover": 0.0001487934687863807,
+        "fe_beta_turnover": -0.1868,
+        "fe_p_turnover": 0.04682567188770355,
+        "fe_beta_tenure": 0.0022,
+        "fe_p_tenure": 0.45436163675006125,
+        "fe_beta_training_per_staff": 0.0044,
+        "fe_p_training_per_staff": 0.7432293915585454,
+        "fe_beta_wait_mean": -0.1383,
+        "fe_p_wait_mean": 7.798055665178013e-13,
+        "r2": 0.5137
+      }
+    ],
+    "fe_lags_no_spam_min1rev": [
+      {
+        "lag_months": 0,
+        "n_store_months": 3622,
+        "bivariate_r_turnover": -0.0751,
+        "bivariate_p_turnover": 6.017419242629393e-06,
+        "fe_beta_turnover": 0.1948,
+        "fe_p_turnover": 0.057164793254370384,
+        "fe_beta_tenure": 0.0128,
+        "fe_p_tenure": 1.0173830772591394e-07,
+        "fe_beta_training_per_staff": 0.0015,
+        "fe_p_training_per_staff": 0.8995768929466715,
+        "fe_beta_wait_mean": -0.1302,
+        "fe_p_wait_mean": 2.2777546868414847e-14,
+        "r2": 0.4769
+      },
+      {
+        "lag_months": 1,
+        "n_store_months": 3463,
+        "bivariate_r_turnover": -0.1634,
+        "bivariate_p_turnover": 3.815482083780595e-22,
+        "fe_beta_turnover": -0.452,
+        "fe_p_turnover": 1.8797097097472308e-05,
+        "fe_beta_tenure": 0.0125,
+        "fe_p_tenure": 4.7333704631000025e-07,
+        "fe_beta_training_per_staff": 0.0065,
+        "fe_p_training_per_staff": 0.5996336767235126,
+        "fe_beta_wait_mean": -0.1102,
+        "fe_p_wait_mean": 8.452019196595528e-10,
+        "r2": 0.4924
+      },
+      {
+        "lag_months": 2,
+        "n_store_months": 3303,
+        "bivariate_r_turnover": -0.1164,
+        "bivariate_p_turnover": 1.9790400532797616e-11,
+        "fe_beta_turnover": -0.3333,
+        "fe_p_turnover": 0.00025624427557926924,
+        "fe_beta_tenure": 0.0062,
+        "fe_p_tenure": 0.016548626490833957,
+        "fe_beta_training_per_staff": -0.0029,
+        "fe_p_training_per_staff": 0.8250388145654048,
+        "fe_beta_wait_mean": -0.129,
+        "fe_p_wait_mean": 1.3455843874392474e-13,
+        "r2": 0.4904
+      },
+      {
+        "lag_months": 3,
+        "n_store_months": 3143,
+        "bivariate_r_turnover": -0.0671,
+        "bivariate_p_turnover": 0.0001677065397979152,
+        "fe_beta_turnover": -0.1395,
+        "fe_p_turnover": 0.13246579790991878,
+        "fe_beta_tenure": 0.0016,
+        "fe_p_tenure": 0.5923928028216622,
+        "fe_beta_training_per_staff": -0.0089,
+        "fe_p_training_per_staff": 0.4887449375907835,
+        "fe_beta_wait_mean": -0.1319,
+        "fe_p_wait_mean": 2.5739429278613113e-11,
+        "r2": 0.4884
+      }
+    ]
+  },
+  "Q3_H4_store_type": {
+    "with_spam": {
+      "n_tttm": 39,
+      "n_mat_pho": 80,
+      "tttm_mean_bayes": 4.1856,
+      "mat_pho_mean_bayes": 4.084,
+      "raw_diff_tttm_minus_mp": 0.1015,
+      "welch_t_p": 1.2023646944894803e-07,
+      "mwu_p": 2.5790280793883846e-06,
+      "store_ols_beta_tttm": 0.0906,
+      "store_ols_p_tttm": 0.001918474056508793,
+      "review_ols_n": 62568,
+      "review_ols_beta_tttm": 0.171,
+      "review_ols_p_tttm": 0.0011420676074281617,
+      "all_store_types": [
+        {
+          "store_type": "Mặt phố",
+          "n_stores": 80,
+          "total_reviews": 43794,
+          "weighted_stars": 4.0774,
+          "mean_bayes": 4.084,
+          "median_bayes": 4.0861
+        },
+        {
+          "store_type": "Siêu thị",
+          "n_stores": 11,
+          "total_reviews": 3474,
+          "weighted_stars": 4.1638,
+          "mean_bayes": 4.1201,
+          "median_bayes": 4.1215
+        },
+        {
+          "store_type": "Sân bay/Bến xe",
+          "n_stores": 5,
+          "total_reviews": 2250,
+          "weighted_stars": 4.0498,
+          "mean_bayes": 4.0688,
+          "median_bayes": 4.0796
+        },
+        {
+          "store_type": "TTTM",
+          "n_stores": 39,
+          "total_reviews": 18774,
+          "weighted_stars": 4.2658,
+          "mean_bayes": 4.1856,
+          "median_bayes": 4.1819
+        },
+        {
+          "store_type": "Văn phòng",
+          "n_stores": 25,
+          "total_reviews": 9171,
+          "weighted_stars": 3.7492,
+          "mean_bayes": 3.9297,
+          "median_bayes": 3.9276
+        }
+      ]
+    },
+    "without_spam_sensitivity": {
+      "n_tttm": 39,
+      "n_mat_pho": 80,
+      "tttm_mean_bayes": 4.1831,
+      "mat_pho_mean_bayes": 4.0821,
+      "raw_diff_tttm_minus_mp": 0.101,
+      "welch_t_p": 1.7287152124960986e-07,
+      "mwu_p": 2.5790280793883846e-06,
+      "store_ols_beta_tttm": 0.0936,
+      "store_ols_p_tttm": 0.0012717600822977184,
+      "review_ols_n": 62298,
+      "review_ols_beta_tttm": 0.1764,
+      "review_ols_p_tttm": 0.0007648584071077032,
+      "all_store_types": [
+        {
+          "store_type": "Mặt phố",
+          "n_stores": 80,
+          "total_reviews": 43571,
+          "weighted_stars": 4.0756,
+          "mean_bayes": 4.0821,
+          "median_bayes": 4.0869
+        },
+        {
+          "store_type": "Siêu thị",
+          "n_stores": 11,
+          "total_reviews": 3474,
+          "weighted_stars": 4.1638,
+          "mean_bayes": 4.1189,
+          "median_bayes": 4.1202
+        },
+        {
+          "store_type": "Sân bay/Bến xe",
+          "n_stores": 5,
+          "total_reviews": 2250,
+          "weighted_stars": 4.0498,
+          "mean_bayes": 4.0677,
+          "median_bayes": 4.0788
+        },
+        {
+          "store_type": "TTTM",
+          "n_stores": 39,
+          "total_reviews": 18727,
+          "weighted_stars": 4.264,
+          "mean_bayes": 4.1831,
+          "median_bayes": 4.1808
+        },
+        {
+          "store_type": "Văn phòng",
+          "n_stores": 25,
+          "total_reviews": 9120,
+          "weighted_stars": 3.7422,
+          "mean_bayes": 3.9262,
+          "median_bayes": 3.91
+        }
+      ]
+    }
+  },
+  "Q5_price_hike_pvm": {
+    "sss_store_count": 142,
+    "baseline_yoy_jan_feb": {
+      "orders_change_pct": 4.3,
+      "aov_change_pct": -0.19,
+      "net_rev_change_pct": 4.11
+    },
+    "yoy_mar_dec_2025_vs_2024": {
+      "pre": {
+        "completed_orders_5pct": 460170,
+        "completed_aov": 100817.44,
+        "gross_aov": 102820.88,
+        "units_per_order": 2.0732,
+        "promo_usage_rate_pct": 14.034,
+        "avg_discount_rate_pct": 1.948,
+        "cancel_rate_pct": 1.815,
+        "refund_rate_pct": 0.744
+      },
+      "post": {
+        "completed_orders_5pct": 480647,
+        "completed_aov": 107381.48,
+        "gross_aov": 109474.87,
+        "units_per_order": 2.075,
+        "promo_usage_rate_pct": 13.985,
+        "avg_discount_rate_pct": 1.912,
+        "cancel_rate_pct": 1.796,
+        "refund_rate_pct": 0.734
+      },
+      "orders_change_pct": 4.45,
+      "aov_change_pct": 6.51,
+      "net_rev_change_pct": 11.25,
+      "units_per_order_change_pct": 0.09,
+      "promo_rate_shift_pp": -0.049,
+      "cancel_rate_shift_pp": -0.019,
+      "refund_rate_shift_pp": -0.01,
+      "paired_test_ord_yoy_step_vs_janfeb_p": 0.9676893669655511,
+      "paired_test_aov_yoy_p": 3.7834106130892505e-79
+    },
+    "short_term_mar_apr_vs_jan_feb_2025": {
+      "pre": {
+        "completed_orders_5pct": 77403,
+        "completed_aov": 100631.12,
+        "gross_aov": 102633.26,
+        "units_per_order": 2.0713,
+        "promo_usage_rate_pct": 13.935,
+        "avg_discount_rate_pct": 1.951,
+        "cancel_rate_pct": 1.875,
+        "refund_rate_pct": 0.796
+      },
+      "post": {
+        "completed_orders_5pct": 91478,
+        "completed_aov": 107099.13,
+        "gross_aov": 109191.93,
+        "units_per_order": 2.0721,
+        "promo_usage_rate_pct": 14.001,
+        "avg_discount_rate_pct": 1.917,
+        "cancel_rate_pct": 1.763,
+        "refund_rate_pct": 0.703
+      },
+      "orders_change_pct": 18.18,
+      "aov_change_pct": 6.43,
+      "net_rev_change_pct": 25.78,
+      "units_per_order_change_pct": 0.04,
+      "promo_rate_shift_pp": 0.066,
+      "cancel_rate_shift_pp": -0.112,
+      "refund_rate_shift_pp": -0.093
+    },
+    "pvm_yoy_mar_dec": {
+      "gross_rev_change_pct": 11.209,
+      "qty_change_pct": 4.538,
+      "avg_unit_price_pre": 49595.0,
+      "avg_unit_price_post": 52760.0,
+      "avg_unit_price_change_pct": 6.382,
+      "volume_effect_pp_of_rev0": 4.538,
+      "price_effect_pp_of_rev0": 6.702,
+      "mix_effect_pp_of_rev0": -0.031,
+      "volume_share_of_delta_pct": 40.48,
+      "price_share_of_delta_pct": 59.79,
+      "mix_share_of_delta_pct": -0.27,
+      "pvm_identity_error_vnd": 0.0,
+      "category_mix_shift": [
+        {
+          "category": "Trà",
+          "share0_pct": 29.881,
+          "share1_pct": 29.834,
+          "share_shift_pp": -0.047,
+          "qty_change_pct": 4.37,
+          "avg_p0": 52139.0,
+          "avg_p1": 54748.0
+        },
+        {
+          "category": "Espresso",
+          "share0_pct": 10.857,
+          "share1_pct": 10.819,
+          "share_shift_pp": -0.038,
+          "qty_change_pct": 4.17,
+          "avg_p0": 62140.0,
+          "avg_p1": 67020.0
+        },
+        {
+          "category": "Freeze",
+          "share0_pct": 14.131,
+          "share1_pct": 14.093,
+          "share_shift_pp": -0.038,
+          "qty_change_pct": 4.25,
+          "avg_p0": 62098.0,
+          "avg_p1": 65310.0
+        },
+        {
+          "category": "Bánh ngọt",
+          "share0_pct": 2.579,
+          "share1_pct": 2.556,
+          "share_shift_pp": -0.023,
+          "qty_change_pct": 3.6,
+          "avg_p0": 35000.0,
+          "avg_p1": 37000.0
+        },
+        {
+          "category": "Cà phê phin",
+          "share0_pct": 26.058,
+          "share1_pct": 26.037,
+          "share_shift_pp": -0.021,
+          "qty_change_pct": 4.45,
+          "avg_p0": 38120.0,
+          "avg_p1": 41193.0
+        },
+        {
+          "category": "Bánh mì",
+          "share0_pct": 3.488,
+          "share1_pct": 3.563,
+          "share_shift_pp": 0.075,
+          "qty_change_pct": 6.78,
+          "avg_p0": 25000.0,
+          "avg_p1": 26000.0
+        },
+        {
+          "category": "PhinDi",
+          "share0_pct": 13.006,
+          "share1_pct": 13.099,
+          "share_shift_pp": 0.093,
+          "qty_change_pct": 5.29,
+          "avg_p0": 52173.0,
+          "avg_p1": 56298.0
+        }
+      ],
+      "size_mix_shift": [
+        {
+          "size": "-",
+          "share0_pct": 6.067,
+          "share1_pct": 6.119,
+          "share_shift_pp": 0.052,
+          "qty_change_pct": 5.43
+        },
+        {
+          "size": "L",
+          "share0_pct": 16.518,
+          "share1_pct": 16.581,
+          "share_shift_pp": 0.063,
+          "qty_change_pct": 4.94
+        },
+        {
+          "size": "M",
+          "share0_pct": 40.575,
+          "share1_pct": 40.473,
+          "share_shift_pp": -0.102,
+          "qty_change_pct": 4.28
+        },
+        {
+          "size": "S",
+          "share0_pct": 36.84,
+          "share1_pct": 36.827,
+          "share_shift_pp": -0.013,
+          "qty_change_pct": 4.5
+        }
+      ]
+    },
+    "pvm_short_term_mar_apr_vs_jan_feb_2025": {
+      "gross_rev_change_pct": 25.736,
+      "qty_change_pct": 18.229,
+      "avg_unit_price_pre": 49551.0,
+      "avg_unit_price_post": 52697.5,
+      "avg_unit_price_change_pct": 6.35,
+      "volume_effect_pp_of_rev0": 18.229,
+      "price_effect_pp_of_rev0": 7.582,
+      "mix_effect_pp_of_rev0": -0.074,
+      "volume_share_of_delta_pct": 70.83,
+      "price_share_of_delta_pct": 29.46,
+      "mix_share_of_delta_pct": -0.29,
+      "pvm_identity_error_vnd": 0.0,
+      "category_mix_shift": [
+        {
+          "category": "Trà",
+          "share0_pct": 29.859,
+          "share1_pct": 29.711,
+          "share_shift_pp": -0.148,
+          "qty_change_pct": 17.65,
+          "avg_p0": 52090.0,
+          "avg_p1": 54760.0
+        },
+        {
+          "category": "PhinDi",
+          "share0_pct": 13.217,
+          "share1_pct": 13.153,
+          "share_shift_pp": -0.064,
+          "qty_change_pct": 17.66,
+          "avg_p0": 52138.0,
+          "avg_p1": 56323.0
+        },
+        {
+          "category": "Espresso",
+          "share0_pct": 10.831,
+          "share1_pct": 10.788,
+          "share_shift_pp": -0.043,
+          "qty_change_pct": 17.76,
+          "avg_p0": 62048.0,
+          "avg_p1": 66907.0
+        },
+        {
+          "category": "Bánh ngọt",
+          "share0_pct": 2.578,
+          "share1_pct": 2.556,
+          "share_shift_pp": -0.022,
+          "qty_change_pct": 17.23,
+          "avg_p0": 35000.0,
+          "avg_p1": 37000.0
+        },
+        {
+          "category": "Freeze",
+          "share0_pct": 13.953,
+          "share1_pct": 13.97,
+          "share_shift_pp": 0.017,
+          "qty_change_pct": 18.37,
+          "avg_p0": 62149.0,
+          "avg_p1": 65290.0
+        },
+        {
+          "category": "Bánh mì",
+          "share0_pct": 3.55,
+          "share1_pct": 3.577,
+          "share_shift_pp": 0.027,
+          "qty_change_pct": 19.13,
+          "avg_p0": 25000.0,
+          "avg_p1": 26000.0
+        },
+        {
+          "category": "Cà phê phin",
+          "share0_pct": 26.012,
+          "share1_pct": 26.244,
+          "share_shift_pp": 0.232,
+          "qty_change_pct": 19.28,
+          "avg_p0": 38154.0,
+          "avg_p1": 41170.0
+        }
+      ],
+      "size_mix_shift": [
+        {
+          "size": "-",
+          "share0_pct": 6.128,
+          "share1_pct": 6.134,
+          "share_shift_pp": 0.006,
+          "qty_change_pct": 18.33
+        },
+        {
+          "size": "L",
+          "share0_pct": 16.589,
+          "share1_pct": 16.549,
+          "share_shift_pp": -0.04,
+          "qty_change_pct": 17.94
+        },
+        {
+          "size": "M",
+          "share0_pct": 40.309,
+          "share1_pct": 40.461,
+          "share_shift_pp": 0.152,
+          "qty_change_pct": 18.67
+        },
+        {
+          "size": "S",
+          "share0_pct": 36.974,
+          "share1_pct": 36.857,
+          "share_shift_pp": -0.117,
+          "qty_change_pct": 17.86
+        }
+      ]
+    },
+    "monthly_yoy_trajectory": [
+      {
+        "month_num": 1,
+        "orders_yoy_pct": 1.26,
+        "aov_yoy_pct": -0.97,
+        "net_rev_yoy_pct": 0.28
+      },
+      {
+        "month_num": 2,
+        "orders_yoy_pct": 7.67,
+        "aov_yoy_pct": 0.67,
+        "net_rev_yoy_pct": 8.39
+      },
+      {
+        "month_num": 3,
+        "orders_yoy_pct": 5.54,
+        "aov_yoy_pct": 5.7,
+        "net_rev_yoy_pct": 11.56
+      },
+      {
+        "month_num": 4,
+        "orders_yoy_pct": 4.56,
+        "aov_yoy_pct": 6.49,
+        "net_rev_yoy_pct": 11.35
+      },
+      {
+        "month_num": 5,
+        "orders_yoy_pct": 5.5,
+        "aov_yoy_pct": 6.63,
+        "net_rev_yoy_pct": 12.5
+      },
+      {
+        "month_num": 6,
+        "orders_yoy_pct": 4.81,
+        "aov_yoy_pct": 6.42,
+        "net_rev_yoy_pct": 11.54
+      },
+      {
+        "month_num": 7,
+        "orders_yoy_pct": 3.65,
+        "aov_yoy_pct": 7.54,
+        "net_rev_yoy_pct": 11.46
+      },
+      {
+        "month_num": 8,
+        "orders_yoy_pct": 4.6,
+        "aov_yoy_pct": 6.54,
+        "net_rev_yoy_pct": 11.44
+      },
+      {
+        "month_num": 9,
+        "orders_yoy_pct": 3.98,
+        "aov_yoy_pct": 5.96,
+        "net_rev_yoy_pct": 10.18
+      },
+      {
+        "month_num": 10,
+        "orders_yoy_pct": 4.43,
+        "aov_yoy_pct": 6.63,
+        "net_rev_yoy_pct": 11.35
+      },
+      {
+        "month_num": 11,
+        "orders_yoy_pct": 3.88,
+        "aov_yoy_pct": 6.18,
+        "net_rev_yoy_pct": 10.3
+      },
+      {
+        "month_num": 12,
+        "orders_yoy_pct": 3.47,
+        "aov_yoy_pct": 6.87,
+        "net_rev_yoy_pct": 10.58
+      }
+    ]
+  },
+  "Q6_location_did": {
+    "stores_with_coords": 157,
+    "stores_excluded_missing_coords": [
+      "HL086",
+      "HL147",
+      "HL155"
+    ],
+    "competitor_density": {
+      "spearman_300m_rho": 0.095,
+      "spearman_300m_p": 0.23215589466816022,
+      "spearman_500m_rho": 0.1518,
+      "spearman_500m_p": 0.055339404054939055,
+      "ols_beta_comp_300m": 0.0081,
+      "ols_p_comp_300m": 0.20677468417460076,
+      "ols_beta_comp_500m": 0.009,
+      "ols_p_comp_500m": 0.07301084273614904,
+      "ols_p_comp_500m_nospam": 0.07900799726099045,
+      "by_bucket_500m": [
+        {
+          "bucket_500m": "0 đối thủ",
+          "n_stores": 19,
+          "mean_bayes": 4.0663,
+          "mean_bayes_nospam": 4.0653
+        },
+        {
+          "bucket_500m": "1-2 đối thủ",
+          "n_stores": 75,
+          "mean_bayes": 4.0782,
+          "mean_bayes_nospam": 4.0774
+        },
+        {
+          "bucket_500m": ">=3 đối thủ",
+          "n_stores": 66,
+          "mean_bayes": 4.1021,
+          "mean_bayes_nospam": 4.0979
+        }
+      ]
+    },
+    "did_500m": {
+      "radius_m": 500,
+      "total_pairs_all_24_25": 23,
+      "n_treated_incumbents_balanced": 20,
+      "n_control_incumbents_same_city": 80,
+      "treated_cities": [
+        "Hà Nội",
+        "TP.HCM"
+      ],
+      "did_window_6m_orders_beta": -0.0843,
+      "did_window_6m_orders_pct": -8.09,
+      "did_window_6m_orders_se": 0.0269,
+      "did_window_6m_orders_p": 0.0017025041949764095,
+      "did_window_6m_net_pct": -8.36,
+      "did_window_6m_net_p": 0.0036964963173230876,
+      "did_full24m_orders_pct": -7.82,
+      "did_full24m_orders_p": 0.0010976969539116244,
+      "parallel_trends_joint_f": 1.1243,
+      "parallel_trends_joint_p": 0.35253559604978496,
+      "event_study": [
+        {
+          "rel_month": -6,
+          "beta_log": -0.0247,
+          "pct_effect": -2.44,
+          "se": 0.0191,
+          "p_value": 0.196
+        },
+        {
+          "rel_month": -5,
+          "beta_log": -0.021,
+          "pct_effect": -2.07,
+          "se": 0.0234,
+          "p_value": 0.3697
+        },
+        {
+          "rel_month": -4,
+          "beta_log": 0.0161,
+          "pct_effect": 1.63,
+          "se": 0.0236,
+          "p_value": 0.4947
+        },
+        {
+          "rel_month": -3,
+          "beta_log": -0.0131,
+          "pct_effect": -1.3,
+          "se": 0.018,
+          "p_value": 0.4665
+        },
+        {
+          "rel_month": -2,
+          "beta_log": -0.0151,
+          "pct_effect": -1.5,
+          "se": 0.0136,
+          "p_value": 0.267
+        },
+        {
+          "rel_month": 0,
+          "beta_log": -0.0448,
+          "pct_effect": -4.38,
+          "se": 0.0211,
+          "p_value": 0.0337
+        },
+        {
+          "rel_month": 1,
+          "beta_log": -0.0969,
+          "pct_effect": -9.23,
+          "se": 0.035,
+          "p_value": 0.0057
+        },
+        {
+          "rel_month": 2,
+          "beta_log": -0.0931,
+          "pct_effect": -8.89,
+          "se": 0.0278,
+          "p_value": 0.0008
+        },
+        {
+          "rel_month": 3,
+          "beta_log": -0.0917,
+          "pct_effect": -8.76,
+          "se": 0.0355,
+          "p_value": 0.0098
+        },
+        {
+          "rel_month": 4,
+          "beta_log": -0.0857,
+          "pct_effect": -8.21,
+          "se": 0.0274,
+          "p_value": 0.0018
+        },
+        {
+          "rel_month": 5,
+          "beta_log": -0.0802,
+          "pct_effect": -7.7,
+          "se": 0.0358,
+          "p_value": 0.025
+        },
+        {
+          "rel_month": 6,
+          "beta_log": -0.1198,
+          "pct_effect": -11.29,
+          "se": 0.0314,
+          "p_value": 0.0001
+        }
+      ],
+      "sample_treated_pairs": [
+        {
+          "new_store_id": "HL071",
+          "new_open_date": "2025-08-27",
+          "incumbent_store_id": "HL004",
+          "city": "TP.HCM",
+          "distance_m": 191.4
+        },
+        {
+          "new_store_id": "HL058",
+          "new_open_date": "2024-08-10",
+          "incumbent_store_id": "HL006",
+          "city": "TP.HCM",
+          "distance_m": 326.8
+        },
+        {
+          "new_store_id": "HL045",
+          "new_open_date": "2025-06-29",
+          "incumbent_store_id": "HL009",
+          "city": "TP.HCM",
+          "distance_m": 300.1
+        },
+        {
+          "new_store_id": "HL002",
+          "new_open_date": "2024-07-08",
+          "incumbent_store_id": "HL013",
+          "city": "TP.HCM",
+          "distance_m": 143.6
+        },
+        {
+          "new_store_id": "HL065",
+          "new_open_date": "2025-01-22",
+          "incumbent_store_id": "HL016",
+          "city": "TP.HCM",
+          "distance_m": 143.1
+        },
+        {
+          "new_store_id": "HL029",
+          "new_open_date": "2025-09-09",
+          "incumbent_store_id": "HL019",
+          "city": "TP.HCM",
+          "distance_m": 296.3
+        },
+        {
+          "new_store_id": "HL058",
+          "new_open_date": "2024-08-10",
+          "incumbent_store_id": "HL024",
+          "city": "TP.HCM",
+          "distance_m": 249.4
+        },
+        {
+          "new_store_id": "HL059",
+          "new_open_date": "2025-08-02",
+          "incumbent_store_id": "HL035",
+          "city": "TP.HCM",
+          "distance_m": 216.6
+        },
+        {
+          "new_store_id": "HL045",
+          "new_open_date": "2025-06-29",
+          "incumbent_store_id": "HL046",
+          "city": "TP.HCM",
+          "distance_m": 491.2
+        },
+        {
+          "new_store_id": "HL065",
+          "new_open_date": "2025-01-22",
+          "incumbent_store_id": "HL048",
+          "city": "TP.HCM",
+          "distance_m": 446.2
+        },
+        {
+          "new_store_id": "HL026",
+          "new_open_date": "2025-01-18",
+          "incumbent_store_id": "HL053",
+          "city": "TP.HCM",
+          "distance_m": 295.2
+        },
+        {
+          "new_store_id": "HL072",
+          "new_open_date": "2024-07-04",
+          "incumbent_store_id": "HL054",
+          "city": "TP.HCM",
+          "distance_m": 306.2
+        },
+        {
+          "new_store_id": "HL045",
+          "new_open_date": "2025-06-29",
+          "incumbent_store_id": "HL067",
+          "city": "TP.HCM",
+          "distance_m": 274.9
+        },
+        {
+          "new_store_id": "HL065",
+          "new_open_date": "2025-01-22",
+          "incumbent_store_id": "HL075",
+          "city": "TP.HCM",
+          "distance_m": 193.5
+        },
+        {
+          "new_store_id": "HL071",
+          "new_open_date": "2025-08-27",
+          "incumbent_store_id": "HL079",
+          "city": "TP.HCM",
+          "distance_m": 190.3
+        },
+        {
+          "new_store_id": "HL121",
+          "new_open_date": "2025-07-08",
+          "incumbent_store_id": "HL081",
+          "city": "Hà Nội",
+          "distance_m": 432.6
+        },
+        {
+          "new_store_id": "HL096",
+          "new_open_date": "2024-05-19",
+          "incumbent_store_id": "HL092",
+          "city": "Hà Nội",
+          "distance_m": 364.1
+        },
+        {
+          "new_store_id": "HL120",
+          "new_open_date": "2025-09-19",
+          "incumbent_store_id": "HL093",
+          "city": "Hà Nội",
+          "distance_m": 474.4
+        },
+        {
+          "new_store_id": "HL109",
+          "new_open_date": "2024-06-12",
+          "incumbent_store_id": "HL124",
+          "city": "Hà Nội",
+          "distance_m": 256.0
+        },
+        {
+          "new_store_id": "HL121",
+          "new_open_date": "2025-07-08",
+          "incumbent_store_id": "HL129",
+          "city": "Hà Nội",
+          "distance_m": 260.7
+        }
+      ]
+    },
+    "did_800m_sensitivity": {
+      "radius_m": 800,
+      "total_pairs_all_24_25": 36,
+      "n_treated_incumbents_balanced": 29,
+      "n_control_incumbents_same_city": 80,
+      "treated_cities": [
+        "Hà Nội",
+        "TP.HCM"
+      ],
+      "did_window_6m_orders_beta": -0.0522,
+      "did_window_6m_orders_pct": -5.08,
+      "did_window_6m_orders_se": 0.0203,
+      "did_window_6m_orders_p": 0.010176966555996288,
+      "did_window_6m_net_pct": -5.24,
+      "did_window_6m_net_p": 0.016789697280622,
+      "did_full24m_orders_pct": -5.16,
+      "did_full24m_orders_p": 0.003989163993372644,
+      "parallel_trends_joint_f": 0.747,
+      "parallel_trends_joint_p": 0.5900467608682243,
+      "event_study": [
+        {
+          "rel_month": -6,
+          "beta_log": -0.0169,
+          "pct_effect": -1.68,
+          "se": 0.0132,
+          "p_value": 0.2009
+        },
+        {
+          "rel_month": -5,
+          "beta_log": -0.0133,
+          "pct_effect": -1.33,
+          "se": 0.0193,
+          "p_value": 0.4889
+        },
+        {
+          "rel_month": -4,
+          "beta_log": 0.006,
+          "pct_effect": 0.6,
+          "se": 0.0163,
+          "p_value": 0.7109
+        },
+        {
+          "rel_month": -3,
+          "beta_log": -0.0207,
+          "pct_effect": -2.05,
+          "se": 0.0141,
+          "p_value": 0.1435
+        },
+        {
+          "rel_month": -2,
+          "beta_log": -0.0057,
+          "pct_effect": -0.57,
+          "se": 0.0121,
+          "p_value": 0.6348
+        },
+        {
+          "rel_month": 0,
+          "beta_log": -0.0323,
+          "pct_effect": -3.18,
+          "se": 0.0176,
+          "p_value": 0.0657
+        },
+        {
+          "rel_month": 1,
+          "beta_log": -0.0648,
+          "pct_effect": -6.27,
+          "se": 0.0268,
+          "p_value": 0.0157
+        },
+        {
+          "rel_month": 2,
+          "beta_log": -0.0611,
+          "pct_effect": -5.92,
+          "se": 0.022,
+          "p_value": 0.0054
+        },
+        {
+          "rel_month": 3,
+          "beta_log": -0.0629,
+          "pct_effect": -6.09,
+          "se": 0.0261,
+          "p_value": 0.0162
+        },
+        {
+          "rel_month": 4,
+          "beta_log": -0.051,
+          "pct_effect": -4.97,
+          "se": 0.0235,
+          "p_value": 0.0304
+        },
+        {
+          "rel_month": 5,
+          "beta_log": -0.0456,
+          "pct_effect": -4.46,
+          "se": 0.0272,
+          "p_value": 0.0939
+        },
+        {
+          "rel_month": 6,
+          "beta_log": -0.0766,
+          "pct_effect": -7.38,
+          "se": 0.0276,
+          "p_value": 0.0054
+        }
+      ],
+      "sample_treated_pairs": [
+        {
+          "new_store_id": "HL072",
+          "new_open_date": "2024-07-04",
+          "incumbent_store_id": "HL004",
+          "city": "TP.HCM",
+          "distance_m": 734.9
+        },
+        {
+          "new_store_id": "HL058",
+          "new_open_date": "2024-08-10",
+          "incumbent_store_id": "HL006",
+          "city": "TP.HCM",
+          "distance_m": 326.8
+        },
+        {
+          "new_store_id": "HL045",
+          "new_open_date": "2025-06-29",
+          "incumbent_store_id": "HL009",
+          "city": "TP.HCM",
+          "distance_m": 300.1
+        },
+        {
+          "new_store_id": "HL026",
+          "new_open_date": "2025-01-18",
+          "incumbent_store_id": "HL012",
+          "city": "TP.HCM",
+          "distance_m": 512.4
+        },
+        {
+          "new_store_id": "HL002",
+          "new_open_date": "2024-07-08",
+          "incumbent_store_id": "HL013",
+          "city": "TP.HCM",
+          "distance_m": 143.6
+        },
+        {
+          "new_store_id": "HL065",
+          "new_open_date": "2025-01-22",
+          "incumbent_store_id": "HL016",
+          "city": "TP.HCM",
+          "distance_m": 143.1
+        },
+        {
+          "new_store_id": "HL029",
+          "new_open_date": "2025-09-09",
+          "incumbent_store_id": "HL019",
+          "city": "TP.HCM",
+          "distance_m": 296.3
+        },
+        {
+          "new_store_id": "HL058",
+          "new_open_date": "2024-08-10",
+          "incumbent_store_id": "HL024",
+          "city": "TP.HCM",
+          "distance_m": 249.4
+        },
+        {
+          "new_store_id": "HL059",
+          "new_open_date": "2025-08-02",
+          "incumbent_store_id": "HL035",
+          "city": "TP.HCM",
+          "distance_m": 216.6
+        },
+        {
+          "new_store_id": "HL045",
+          "new_open_date": "2025-06-29",
+          "incumbent_store_id": "HL039",
+          "city": "TP.HCM",
+          "distance_m": 609.1
+        },
+        {
+          "new_store_id": "HL026",
+          "new_open_date": "2025-01-18",
+          "incumbent_store_id": "HL041",
+          "city": "TP.HCM",
+          "distance_m": 688.9
+        },
+        {
+          "new_store_id": "HL045",
+          "new_open_date": "2025-06-29",
+          "incumbent_store_id": "HL046",
+          "city": "TP.HCM",
+          "distance_m": 491.2
+        },
+        {
+          "new_store_id": "HL065",
+          "new_open_date": "2025-01-22",
+          "incumbent_store_id": "HL048",
+          "city": "TP.HCM",
+          "distance_m": 446.2
+        },
+        {
+          "new_store_id": "HL026",
+          "new_open_date": "2025-01-18",
+          "incumbent_store_id": "HL053",
+          "city": "TP.HCM",
+          "distance_m": 295.2
+        },
+        {
+          "new_store_id": "HL072",
+          "new_open_date": "2024-07-04",
+          "incumbent_store_id": "HL054",
+          "city": "TP.HCM",
+          "distance_m": 306.2
+        },
+        {
+          "new_store_id": "HL072",
+          "new_open_date": "2024-07-04",
+          "incumbent_store_id": "HL066",
+          "city": "TP.HCM",
+          "distance_m": 693.3
+        },
+        {
+          "new_store_id": "HL045",
+          "new_open_date": "2025-06-29",
+          "incumbent_store_id": "HL067",
+          "city": "TP.HCM",
+          "distance_m": 274.9
+        },
+        {
+          "new_store_id": "HL002",
+          "new_open_date": "2024-07-08",
+          "incumbent_store_id": "HL073",
+          "city": "TP.HCM",
+          "distance_m": 665.0
+        },
+        {
+          "new_store_id": "HL065",
+          "new_open_date": "2025-01-22",
+          "incumbent_store_id": "HL075",
+          "city": "TP.HCM",
+          "distance_m": 193.5
+        },
+        {
+          "new_store_id": "HL071",
+          "new_open_date": "2025-08-27",
+          "incumbent_store_id": "HL079",
+          "city": "TP.HCM",
+          "distance_m": 190.3
+        },
+        {
+          "new_store_id": "HL121",
+          "new_open_date": "2025-07-08",
+          "incumbent_store_id": "HL081",
+          "city": "Hà Nội",
+          "distance_m": 432.6
+        },
+        {
+          "new_store_id": "HL096",
+          "new_open_date": "2024-05-19",
+          "incumbent_store_id": "HL089",
+          "city": "Hà Nội",
+          "distance_m": 510.4
+        },
+        {
+          "new_store_id": "HL096",
+          "new_open_date": "2024-05-19",
+          "incumbent_store_id": "HL092",
+          "city": "Hà Nội",
+          "distance_m": 364.1
+        },
+        {
+          "new_store_id": "HL120",
+          "new_open_date": "2025-09-19",
+          "incumbent_store_id": "HL093",
+          "city": "Hà Nội",
+          "distance_m": 474.4
+        },
+        {
+          "new_store_id": "HL120",
+          "new_open_date": "2025-09-19",
+          "incumbent_store_id": "HL108",
+          "city": "Hà Nội",
+          "distance_m": 516.1
+        },
+        {
+          "new_store_id": "HL096",
+          "new_open_date": "2024-05-19",
+          "incumbent_store_id": "HL114",
+          "city": "Hà Nội",
+          "distance_m": 708.2
+        },
+        {
+          "new_store_id": "HL109",
+          "new_open_date": "2024-06-12",
+          "incumbent_store_id": "HL124",
+          "city": "Hà Nội",
+          "distance_m": 256.0
+        },
+        {
+          "new_store_id": "HL120",
+          "new_open_date": "2025-09-19",
+          "incumbent_store_id": "HL128",
+          "city": "Hà Nội",
+          "distance_m": 651.4
+        },
+        {
+          "new_store_id": "HL121",
+          "new_open_date": "2025-07-08",
+          "incumbent_store_id": "HL129",
+          "city": "Hà Nội",
+          "distance_m": 260.7
+        }
+      ]
+    }
+  }
+}

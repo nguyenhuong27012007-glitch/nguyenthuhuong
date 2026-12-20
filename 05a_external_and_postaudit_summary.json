@@ -1,0 +1,141 @@
+{
+  "external_district_demographics": {
+    "n_districts": 31,
+    "n_cities": 5,
+    "stores_matched": 160,
+    "stores_total": 160,
+    "min_density": 1624.3,
+    "max_density": 40043.0,
+    "median_density": 22004.5,
+    "highest_density_district": {
+      "city": "TP.HCM",
+      "district": "Quận 10",
+      "density_per_km2": 40043.0
+    },
+    "lowest_density_district": {
+      "city": "Cần Thơ",
+      "district": "Cái Răng",
+      "density_per_km2": 1624.3
+    }
+  },
+  "external_competitor_prices": {
+    "n_highlands_skus": 25,
+    "pl_matched_skus": 23,
+    "kt_matched_skus": 22,
+    "pl_price_index_before_mean": 97.89,
+    "pl_price_index_after_mean": 104.1,
+    "kt_price_index_before_mean": 98.64,
+    "kt_price_index_after_mean": 104.98,
+    "by_category": [
+      {
+        "category": "Bánh mì",
+        "n_skus": 2,
+        "pl_n": 1,
+        "pl_pi_before": 55.56,
+        "pl_pi_after": 57.78,
+        "kt_n": 0,
+        "kt_pi_before": NaN,
+        "kt_pi_after": NaN
+      },
+      {
+        "category": "Bánh ngọt",
+        "n_skus": 3,
+        "pl_n": 3,
+        "pl_pi_before": 92.11,
+        "pl_pi_after": 97.37,
+        "kt_n": 2,
+        "kt_pi_before": 79.16,
+        "kt_pi_after": 83.69
+      },
+      {
+        "category": "Cà phê phin",
+        "n_skus": 4,
+        "pl_n": 4,
+        "pl_pi_before": 95.82,
+        "pl_pi_after": 103.34,
+        "kt_n": 4,
+        "kt_pi_before": 76.67,
+        "kt_pi_after": 82.66
+      },
+      {
+        "category": "Espresso",
+        "n_skus": 4,
+        "pl_n": 4,
+        "pl_pi_before": 117.84,
+        "pl_pi_after": 126.88,
+        "kt_n": 4,
+        "kt_pi_before": 133.23,
+        "kt_pi_after": 143.41
+      },
+      {
+        "category": "Freeze",
+        "n_skus": 4,
+        "pl_n": 4,
+        "pl_pi_before": 96.76,
+        "pl_pi_after": 101.23,
+        "kt_n": 4,
+        "kt_pi_before": 105.64,
+        "kt_pi_after": 110.52
+      },
+      {
+        "category": "PhinDi",
+        "n_skus": 3,
+        "pl_n": 2,
+        "pl_pi_before": 97.31,
+        "pl_pi_after": 104.38,
+        "kt_n": 3,
+        "kt_pi_before": 101.82,
+        "kt_pi_after": 109.23
+      },
+      {
+        "category": "Trà",
+        "n_skus": 5,
+        "pl_n": 5,
+        "pl_pi_before": 96.67,
+        "pl_pi_after": 101.94,
+        "kt_n": 5,
+        "kt_pi_before": 88.81,
+        "kt_pi_after": 93.65
+      }
+    ]
+  },
+  "ai_post_audit_50": {
+    "n_audited": 50,
+    "verdict_counts": {
+      "Đúng hoàn toàn": 47,
+      "Sai nhẹ khía cạnh": 2,
+      "Sai cảm xúc": 1
+    },
+    "exact_10_of_10_count": 47,
+    "exact_10_of_10_pct": 94.0,
+    "edge_cases": [
+      {
+        "review_id": "R0012518",
+        "source": "Google Maps",
+        "stars": 5,
+        "text_clean": "Ghé chi nhánh này lần thứ ba. Sẽ quay lại.",
+        "sentiment": "Trung tính",
+        "human_check_verdict": "Sai cảm xúc",
+        "audit_notes": "sentiment: AI='Trung tính' vs Chuẩn='Tích cực'"
+      },
+      {
+        "review_id": "R0062038",
+        "source": "Google Maps",
+        "stars": 3,
+        "text_clean": "Hôm nay ghé buổi sáng. Dù đông nhưng lên món nhanh. Đắt so với chất lượng, không đáng tiền. Nv nói chuyện riêng, khách đứng chờ. Nhiều ổ cắm, wifi mạnh. 10 điểm!",
+        "sentiment": "Hỗn hợp",
+        "human_check_verdict": "Sai nhẹ khía cạnh",
+        "audit_notes": "toc_do_phuc_vu: AI=-1 vs Chuẩn=2"
+      },
+      {
+        "review_id": "R0028787",
+        "source": "Google Maps",
+        "stars": 3,
+        "text_clean": "Quán quen của mk. Nhạc nhẹ nhàng, chill. Giá tăng mà chất lượng không tăng. Ít ổ cắm. 👍",
+        "sentiment": "Hỗn hợp",
+        "human_check_verdict": "Sai nhẹ khía cạnh",
+        "audit_notes": "khong_gian: AI=0 vs Chuẩn=1"
+      }
+    ]
+  }
+}
